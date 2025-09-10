@@ -1,6 +1,6 @@
 import React, { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Users, BookOpen } from 'lucide-react';
+import {Users, BookOpen, Star as StarIcon, Github} from 'lucide-react';
 
 interface LayoutProps {
   children: ReactNode;
@@ -43,6 +43,20 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                   Гайд
                 </Link>
               </div>
+            </div>
+
+            {/* GitHub Button */}
+            <div className="flex items-center">
+              <a
+                href="https://github.com/DEFTileu/Curator-s-Helper-VCF"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition-colors group"
+              >
+                <Github className="w-4 h-4" />
+                <span className="hidden sm:inline">DEFTILEU</span>
+                <StarIcon className="w-4 h-4 group-hover:text-yellow-300 transition-colors" />
+              </a>
             </div>
           </div>
         </div>
